@@ -1,0 +1,25 @@
+{
+  "name": "grant-ops",
+  "version": "0.1.0",
+  "description": "Local-first funding operations system for startup grant applications",
+  "scripts": {
+    "doctor": "node doctor.mjs",
+    "verify": "node verify-pipeline.mjs",
+    "normalize": "node normalize-statuses.mjs",
+    "dedup": "node dedup-tracker.mjs",
+    "merge": "node merge-tracker.mjs",
+    "batch:worker": "node batch/run-worker.mjs",
+    "liveness": "node check-liveness.mjs"
+  },
+  "keywords": [
+    "grant-ops",
+    "non-dilutive-funding",
+    "startup-grants",
+    "azure-openai",
+    "funding-operations"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.58.1"
+  }
+}

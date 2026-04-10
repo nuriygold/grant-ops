@@ -1,0 +1,62 @@
+# Grant-Ops founder and company profile
+
+founder:
+  full_name: "Nuriy Founder"
+  email: "founder@example.com"
+  location: "Atlanta, GA"
+  timezone: "America/New_York"
+  linkedin: "https://linkedin.com/in/founder"
+  overlays:
+    - "woman-founded"
+    - "BIPOC-founded"
+    - "Atlanta-based"
+
+company:
+  legal_name: "Nuriy, Inc."
+  brand_name: "Nuriy"
+  stage: "pre-seed"
+  country: "United States"
+  state: "Georgia"
+  sector_tags:
+    - "compliance-tech"
+    - "sustainability-tech"
+    - "supply-chain-transparency"
+    - "AI-enabled infrastructure"
+  one_liner: "Verification and compliance infrastructure for sustainable supply chains."
+  mission: "Make supply-chain trust, traceability, and compliance legible for modern brands and consumers."
+  business_model: "B2B SaaS / infrastructure"
+  entity_status: "Delaware C-Corp"
+  traction_stage: "Pilot and early commercial traction"
+
+funding_strategy:
+  primary_targets:
+    - "startup grants"
+    - "non-dilutive funding"
+    - "mission-aligned foundation programs"
+    - "innovation competitions"
+    - "cloud and infrastructure credits"
+  secondary_targets:
+    - "accelerators"
+    - "fellowships"
+  avoid_by_default:
+    - "high-burden programs with weak strategic value"
+    - "programs that require matching funds not yet secured"
+  priorities:
+    - "mission fit"
+    - "eligibility confidence"
+    - "strategic signaling value"
+    - "deadline feasibility"
+    - "non-dilutive upside"
+
+narrative:
+  company_story: "Nuriy sits at the intersection of sustainability verification, compliance readiness, and trust infrastructure."
+  why_now: "Supply chains face growing verification pressure from consumers, enterprises, and regulators."
+  differentiators:
+    - "compliance-aware product framing"
+    - "trust and verification infrastructure"
+    - "AI-enabled workflows with enterprise readiness"
+  impact_axes:
+    - "ethical sourcing"
+    - "consumer trust"
+    - "sustainability verification"
+    - "labor and supplier transparency"

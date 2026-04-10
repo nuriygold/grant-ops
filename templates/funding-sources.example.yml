@@ -1,0 +1,33 @@
+source_sets:
+  - name: "startup-grants"
+    enabled: true
+    types:
+      - "official grant portal"
+      - "foundation program"
+      - "innovation competition"
+    filters:
+      geography:
+        - "United States"
+      stage:
+        - "pre-seed"
+        - "seed"
+      tags:
+        - "sustainability"
+        - "supply chain"
+        - "compliance"
+        - "AI"
+
+  - name: "founder-programs"
+    enabled: true
+    types:
+      - "accelerator"
+      - "fellowship"
+      - "women founder program"
+      - "BIPOC founder program"
+
+  - name: "credits-and-perks"
+    enabled: true
+    types:
+      - "cloud credits"
+      - "infrastructure credits"
+      - "startup perks"

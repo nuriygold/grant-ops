@@ -1,0 +1,50 @@
+# Grant-Ops canonical tracker states
+
+states:
+  - id: identified
+    label: Identified
+    aliases: [new, sourced]
+    description: Opportunity captured but not yet reviewed
+    dashboard_group: identified
+
+  - id: reviewed
+    label: Reviewed
+    aliases: [evaluated, triaged]
+    description: Opportunity reviewed and scored
+    dashboard_group: reviewed
+
+  - id: drafting
+    label: Drafting
+    aliases: [in_progress, writing]
+    description: Drafting application materials
+    dashboard_group: drafting
+
+  - id: ready
+    label: Ready
+    aliases: [ready_to_submit]
+    description: Materials complete and awaiting submission
+    dashboard_group: ready
+
+  - id: submitted
+    label: Submitted
+    aliases: [applied, sent]
+    description: Application submitted
+    dashboard_group: submitted
+
+  - id: awarded
+    label: Awarded
+    aliases: [won, funded]
+    description: Funding awarded
+    dashboard_group: awarded
+
+  - id: rejected
+    label: Rejected
+    aliases: [declined, not_selected]
+    description: Application declined
+    dashboard_group: rejected
+
+  - id: archived
+    label: Archived
+    aliases: [skip, discarded, ineligible, closed]
+    description: Not pursuing or no longer relevant
+    dashboard_group: archived
