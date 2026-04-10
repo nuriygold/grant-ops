@@ -81,6 +81,7 @@ npx playwright install chromium
 cp config/profile.example.yml config/profile.yml
 cp config/model.example.yml config/model.yml
 cp templates/funding-sources.example.yml funding-sources.yml
+cp secrets.example.json secrets.json
 ```
 
 Then add your company materials:
@@ -92,7 +93,7 @@ Then add your company materials:
 
 ## Runtime
 
-Grant-Ops is Azure OpenAI-first.
+Grant-Ops has its own repo-local secrets file so it does not need to read from OpenCLAw secrets.
 
 The batch workflow uses a provider adapter script in [`batch/run-worker.mjs`](/Users/claw/codex/grant-ops/batch/run-worker.mjs). It supports:
 
@@ -100,7 +101,19 @@ The batch workflow uses a provider adapter script in [`batch/run-worker.mjs`](/U
 - OpenAI
 - Anthropic
 
-You choose the provider with environment variables or `config/model.yml`.
+You choose the provider with `secrets.json` or environment variables. Environment variables still win if both are set.
+
+Minimum setup for Grant-Ops-only secrets:
+
+```json
+{
+  "grant_ops_provider": "azure-openai",
+  "azure_openai_endpoint": "https://YOUR-RESOURCE.openai.azure.com/",
+  "azure_openai_api_key": "YOUR_KEY",
+  "azure_openai_deployment": "gpt-5.4-mini",
+  "azure_openai_api_version": "2024-12-01-preview"
+}
+```
 
 ## Key Files
 

@@ -17,6 +17,9 @@ jds/*
 
 # User config and customization (never auto-updated)
 config/profile.yml
+config/model.yml
+funding-sources.yml
+secrets.json
 portals.yml
 modes/_profile.md
 .update-dismissed
