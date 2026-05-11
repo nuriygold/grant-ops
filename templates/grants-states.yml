@@ -1,0 +1,68 @@
+# Grants canonical tracker states
+
+states:
+  - id: discovered
+    label: Discovered
+    aliases: [new, sourced, identified]
+    description: Opportunity captured but not yet evaluated
+    dashboard_group: identified
+
+  - id: evaluated
+    label: Evaluated
+    aliases: [reviewed, triaged]
+    description: Opportunity reviewed and scored
+    dashboard_group: reviewed
+
+  - id: pursuing
+    label: Pursuing
+    aliases: [approved, active]
+    description: Worth pursuing but not yet in drafting
+    dashboard_group: reviewed
+
+  - id: drafting
+    label: Drafting
+    aliases: [in_progress, writing]
+    description: Drafting application materials
+    dashboard_group: drafting
+
+  - id: ready_to_submit
+    label: Ready to Submit
+    aliases: [ready]
+    description: Materials complete and awaiting human submission
+    dashboard_group: ready
+
+  - id: submitted
+    label: Submitted
+    aliases: [applied, sent]
+    description: Application submitted by the human
+    dashboard_group: submitted
+
+  - id: follow_up
+    label: Follow-up
+    aliases: [followup, pending_response]
+    description: Waiting on sponsor response or post-submission action
+    dashboard_group: submitted
+
+  - id: awarded
+    label: Awarded
+    aliases: [won, funded]
+    description: Funding awarded
+    dashboard_group: awarded
+
+  - id: declined
+    label: Declined
+    aliases: [rejected, not_selected]
+    description: Application declined
+    dashboard_group: rejected
+
+  - id: abandoned
+    label: Abandoned
+    aliases: [withdrawn, dropped]
+    description: Previously active opportunity no longer being pursued
+    dashboard_group: archived
+
+  - id: skip
+    label: SKIP
+    aliases: [ineligible, archived, discarded, closed]
+    description: Not worth pursuing or clearly ineligible
+    dashboard_group: archived
